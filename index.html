@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#060608" />
+    <title>你好 我是 ChatGPT</title>
+    <link rel="icon" href="/openai.svg" />
+  </head>
+  <body>
+    <canvas aria-hidden="true"></canvas>
+    <header>
+      <div class="brand"><img src="/openai.svg" alt="" />OpenAI</div>
+      <nav aria-label="章节">
+        <button>自我介绍</button><button>我的能力</button
+        ><button>与我对话</button>
+      </nav>
+      <button id="sound" aria-pressed="false" aria-label="环境音">
+        <i><b></b><b></b><b></b><b></b><b></b></i><span>声音关</span>
+      </button>
+    </header>
+    <main>
+      <section aria-live="polite">
+        <div id="intro"></div>
+        <h1></h1>
+        <p></p>
+        <a id="action"
+          ><span></span
+          ><svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" /></svg
+        ></a>
+      </section>
+    </main>
+    <footer>
+      <div class="count">
+        <strong></strong>
+        <div><i></i></div>
+        03
+      </div>
+      <div class="arrows">
+        <button aria-label="上一章">
+          <svg viewBox="0 0 24 24">
+            <path d="M21 12H4m7-7-7 7 7 7" />
+          </svg></button
+        ><button aria-label="下一章">
+          <svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" /></svg>
+        </button>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
